@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@color/back">
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="50dp"
+            android:layout_marginLeft="65dp"
+            android:text="Геометрические фигуры"
+            android:textAlignment="center"
+            android:textColor="@color/white"
+            android:textSize="24dp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+
+    <ImageView
+        android:id="@+id/image"
+        android:layout_width="460dp"
+        android:layout_height="265dp"
+        android:src="@drawable/circle_2_removebg_preview" />
+
+
+
+    <Spinner
+        android:spinnerMode="dropdown"
+        android:id="@+id/change"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:background="@drawable/spin"
+        android:layout_marginLeft="30dp"/>
+
+    <EditText
+        android:layout_marginTop="20dp"
+        android:id="@+id/input"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:hint=" Введите данные для расчета"
+        android:background="@drawable/spin"
+        android:layout_marginLeft="30dp"
+        />
+
+    <com.google.android.material.button.MaterialButton
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="40dp"
+        android:id="@+id/btnDecimal"
+        android:layout_width="330dp"
+        android:layout_height="50dp"
+        android:backgroundTint="@color/green"
+        android:textSize="16dp"
+        app:cornerRadius="8dp"
+        android:text="Выполнить расчет"
+        />
+
+
+</LinearLayout>
